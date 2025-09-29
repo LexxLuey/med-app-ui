@@ -124,6 +124,17 @@ export default function DashboardPage() {
       header: 'Error Explanation',
       sortable: false,
       wrap: true,
+      render: (value: any, row: ValidationClaim) => {
+        if (Array.isArray(value)) {
+          return value.map((item, index) => (
+            <span key={index}>
+              {item}
+              {index < value.length - 1 && <br />}
+            </span>
+          ));
+        }
+        return value;
+      },
     },
     {
       key: 'recommended_action' as keyof ValidationClaim,
