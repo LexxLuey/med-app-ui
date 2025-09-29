@@ -117,7 +117,7 @@ frontend/
 ### **Environment Variables**
 ```env
 # Required
-VITE_API_URL=https://your-backend-api.com/api/v1
+NEXT_PUBLIC_API_URL=https://your-backend-api.com/api/v1
 
 # Optional
 NODE_ENV=development
